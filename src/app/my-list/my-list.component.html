@@ -1,0 +1,5 @@
+<p>my-list works!</p>
+<input type="text" [value]="filter" (input)="onFilterChange($event)" placeholder="Filter items..." />
+    <ul>
+      <li *ngFor="let item of filteredItems">{{ item }}</li>
+    </ul>
